@@ -1,0 +1,31 @@
+name: Refresh public profile
+on:
+  schedule:
+    - cron: '37 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml', 'scripts/profile.py']
+permissions:
+  contents: write
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: true
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Read public activity and refresh the chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/profile.py
+          if [ -z "$(git status --porcelain -- assets/activity.svg)" ]; then exit 0; fi
+          sha=$(git rev-parse -q --verify HEAD:assets/activity.svg || true)
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/assets/activity.svg" \
+            -f message="Refresh public activity chart" -f content="$(base64 -w0 assets/activity.svg)" \
+            ${sha:+-f sha=$sha}
