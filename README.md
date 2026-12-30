@@ -1,37 +1,57 @@
-# Hi, I'm Darshan T 👋
+<p align="center">
+  <a href="https://darshan-portfolio-blush.vercel.app/"><img src="./assets/voice-wave.svg" width="100%" alt="Darshan T · AI and Full-Stack Developer · Bengaluru, India"></a>
+</p>
 
-**AI Software Engineer & Full-Stack Developer** · Bengaluru, India
+<p align="center">
+  <a href="https://darshan-portfolio-blush.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/darshan2551/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:darshanaradhya20@gmail.com">Email me</a>
+</p>
 
-[Portfolio](https://darshan-portfolio-blush.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/darshan2551/) · [Email](mailto:darshanaradhya20@gmail.com)
+<h2 align="center">I build software that listens.</h2>
 
-I build Python APIs, React apps and AI tools for voice and documents. I graduated with an MCA in 2026 after completing my BCA, and I have about 10 months of software development internship experience.
+<p align="center">
+  I built a Raspberry Pi smart mirror that responds to voice commands.<br>
+  Now I’m building a phone agent that asks drivers about trip availability.
+</p>
 
-I'm open to full-time roles in **Python backend development, full-stack engineering and applied AI**.
+<p align="center"><strong>Open to full-time roles in applied AI, Python backend and full-stack development.</strong></p>
 
-## What I'm working on
+---
 
-I'm prototyping a **multilingual voice agent** with Python and Pipecat. It calls drivers to ask about trip availability and can switch between Kannada, Hindi and English. One challenge I'm working through is how to handle an unclear reply without recording it as a confirmed trip.
+<p align="center"><samp>IN DEVELOPMENT &nbsp; / &nbsp; MULTILINGUAL VOICE AGENT</samp></p>
 
-## Selected projects
+<h3 align="center">ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಟ್ರಿಪ್‌ಗೆ ಬರ್ತೀರಾ?</h3>
+<p align="center"><em>Are you available for a trip tomorrow morning?</em></p>
 
-| Project | What I built |
+I’m using **Python and Pipecat** to build an agent that can switch between **Kannada, Hindi and English** during a call. The tricky part is knowing when to ask a follow-up. If a driver says “I’ll check and call you back,” the trip should stay unconfirmed.
+
+<p align="center"><a href="https://darshan-portfolio-blush.vercel.app/projects">Explore the prototype and other projects ↗</a></p>
+
+## Selected work
+
+| Project | Engineering detail |
 | --- | --- |
-| [VoiceSplit AI](https://github.com/Darshan2551/voicesplit-ai) | A tool to review suggested audio redactions and export separate WAV files for teammates, customers and the public. |
-| [Chat With Your PDF](https://github.com/Darshan2551/chat-with-pdf) | A Next.js app that retrieves relevant passages from PDF, DOCX and PPTX files to answer questions with Gemini. |
-| [Real-Time Client Project Dashboard](https://github.com/Darshan2551/REAL-TIME-CLIENT-PROJECT-DASHBOARD) | A role-based dashboard that combines saved activity with live Socket.IO updates. Event IDs prevent duplicate entries when the two overlap. |
-| [ProjectNest](https://projectnest06.dpdns.org/) | A marketplace where students request custom projects and track delivery, while admins manage quotes, milestone payments and revisions. |
-| [Bounce Arena](https://github.com/Darshan2551/bouncegame) | A multiplayer game built with React and Canvas. A Node.js server calculates ball movement so every player sees the same match. |
+| **[VoiceSplit AI](https://github.com/Darshan2551/voicesplit-ai)** | Review suggested cuts once, then export different audio files for your team, a customer and the public. |
+| **[Chat With Your PDF](https://github.com/Darshan2551/chat-with-pdf)** | Retrieve relevant passages from PDF, DOCX and PPTX files before Gemini answers a question. |
+| **[Live project dashboard](https://github.com/Darshan2551/REAL-TIME-CLIENT-PROJECT-DASHBOARD)** | Use event IDs to prevent duplicate updates when saved history and live Socket.IO events overlap. |
+| **[ProjectNest](https://projectnest06.dpdns.org/)** | Give students and admins separate workflows for quotes, milestone payments and revisions. |
+| **[Bounce Arena](https://github.com/Darshan2551/bouncegame)** | Calculate ball movement on the server so everyone plays the same match. |
 
-## Internship experience
+## Experience
 
-- **Teleradiology Solutions** — Built FastAPI endpoints for HospitalConnect to track tickets and deadlines, validated requests and enforced role-based access. Integrated Microsoft Graph to retrieve Teams meeting summaries.
-- **Mindset IT Solutions** — Built Django REST APIs, optimized SQL joins and indexes, and wrote unit tests for Python modules.
+I graduated with an **MCA in 2026** after my BCA and completed about **10 months of software development internships**.
 
-## Tools I use
+- **Teleradiology Solutions** — Built FastAPI endpoints for hospital tickets and deadlines, enforced role permissions and integrated Microsoft Graph for Teams meeting summaries.
+- **Mindset IT Solutions** — Developed Django REST APIs, optimized SQL joins and indexes, and wrote Python unit tests.
 
-- **Backend** — Python, FastAPI, Django, Node.js, Express
-- **Frontend** — TypeScript, JavaScript, React, Next.js, Tailwind CSS
-- **AI and computer vision** — Pipecat, Gemini, Qdrant, OpenCV, MediaPipe
-- **Data and infrastructure** — PostgreSQL, MongoDB, MySQL, Docker, Nginx, Linux
+<h3 align="center">My toolkit</h3>
 
-One of my favorite builds is **SpellBound Speculum**, a Raspberry Pi smart mirror that shows my calendar and the news and responds to voice commands through Google Assistant.
+<p align="center">
+  <code>Python</code> <code>FastAPI</code> <code>Django</code> <code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Node.js</code><br>
+  <code>Pipecat</code> <code>Gemini</code> <code>Qdrant</code> <code>OpenCV</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>Docker</code>
+</p>
+
+---
+
+<p align="center"><strong>Working on voice AI or real-time apps?</strong> &nbsp; <a href="mailto:darshanaradhya20@gmail.com">Let’s talk ↗</a></p>
