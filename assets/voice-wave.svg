@@ -7,6 +7,12 @@
 <style>
 @keyframes pulse {0%,100%{transform:scaleY(.95)}50%{transform:scaleY(.52)}}
 @media (prefers-reduced-motion:no-preference){#voice path{transform-origin:0 220px;animation:pulse 5s ease-in-out infinite}}
+@media (prefers-reduced-motion:no-preference){
+.greet{animation:hello 12s infinite;opacity:0}
+@keyframes hello{0%,28%,100%{opacity:1}32%,96%{opacity:0}}
+.role{animation:type 4s steps(25,end) 1;transform-box:fill-box}
+@keyframes type{0%{clip-path:inset(0 100% 0 0)}36%,100%{clip-path:inset(0)}}
+}
 </style>
 <g id="voice" fill="none" stroke="url(#signal)"><path opacity="0.96" style="animation-delay:-0.00s" d="M577 227 C580 227 605 190 652 221 S785 -190 920 212 S1060 477 1240 199"/>
 <path opacity="0.95" style="animation-delay:-0.09s" d="M577 227 C580 227 605 194 652 221 S785 -165 920 212 S1060 460 1240 199"/>
@@ -49,7 +55,10 @@
 <use xlink:href="#voice" stroke-width="1.65"/>
 </g><g fill="#fafaff" font-family="Arial, Helvetica, sans-serif">
 <g fill="#80eeff"><rect x="68" y="83" width="5" height="15" rx="2.5"/><rect x="78" y="74" width="5" height="33" rx="2.5"/><rect x="88" y="79" width="5" height="23" rx="2.5"/><rect x="98" y="85" width="5" height="11" rx="2.5"/></g>
-<text x="123" y="97" font-size="19" letter-spacing="4" fill="#b6bfce">BENGALURU, IN</text>
+<text class="greet" x="124" y="100" font-size="29" font-weight="bold" fill="#89f8ff" opacity="0" style="animation-delay:-8s">ನಮಸ್ಕಾರ</text>
+<text class="greet" x="124" y="100" font-size="29" font-weight="bold" fill="#89f8ff" opacity="1" style="animation-delay:-12s">Hello</text>
+<text class="greet" x="124" y="100" font-size="29" font-weight="bold" fill="#89f8ff" opacity="0" style="animation-delay:-4s">नमस्ते</text>
 <text x="60" y="225" font-size="106" font-weight="700" letter-spacing="-4">Darshan T<tspan fill="#71faff">.</tspan></text>
-<text x="67" y="295" font-size="34" letter-spacing="-.8" fill="#d5d6e6">AI &amp; Full-Stack Developer</text>
+<g class="role"><text x="67" y="295" font-size="34" letter-spacing="-.8" fill="#d5d6e6">AI &amp; Full-Stack Developer</text></g>
+<text x="69" y="350" font-size="19" letter-spacing="3" fill="#b6bfce">BENGALURU  /  INDIA</text>
 </g></svg>

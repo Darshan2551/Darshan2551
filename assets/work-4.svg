@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="255" viewBox="0 0 600 255" color="#ff9bbf">
+<title>Bounce Arena — One game state for every player</title>
+<defs><radialGradient id="light" cx="80%" cy="23%" r="62%"><stop stop-color="#ff9bbf" stop-opacity=".17"/><stop offset="1" stop-color="#ff9bbf" stop-opacity="0"/></radialGradient></defs>
+
+<rect width="600" height="255" rx="21" fill="#090b14"/><rect width="600" height="255" rx="21" fill="url(#light)"/>
+<g fill="#ff9bbf" font-family="Arial, sans-serif">
+<rect x="380" y="50" width="10" height="61" rx="5"/><rect x="540" y="93" width="10" height="61" rx="5"/><path d="M390 90L460 152L517 80" stroke="currentColor" fill="none" stroke-dasharray="6 7" stroke-width="3"/><circle cx="517" cy="80" r="12"/>
+<text x="30" y="51" font-size="20" letter-spacing="1.4">CANVAS + NODE.JS</text>
+<text x="28" y="140" font-size="43" font-weight="700" letter-spacing="-1" fill="#fafaff">Bounce Arena</text>
+<text x="30" y="213" font-size="26" fill="#c9cede">One game state for every player</text>
+<path d="M542 218l23-23m-22 0h22v22" stroke="#ff9bbf" stroke-width="3" fill="none"/>
+</g></svg>
