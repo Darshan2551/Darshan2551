@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400">
+<title>Darshan T — AI and full-stack developer in Bengaluru</title>
+<defs>
+<linearGradient id="signal"><stop stop-color="#478bff" stop-opacity="0"/><stop offset=".34" stop-color="#379cff"/><stop offset=".49" stop-color="#71faff"/><stop offset=".67" stop-color="#8383ff"/><stop offset=".81" stop-color="#df96ff"/><stop offset="1" stop-color="#775aff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#293083"/><stop offset="1" stop-color="#060609"/></radialGradient>
+<filter id="glow" x="-25%" y="-50%" width="150%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<style>
+@keyframes pulse {0%,100%{transform:scaleY(.95)}50%{transform:scaleY(.52)}}
+@media (prefers-reduced-motion:no-preference){#voice path{transform-origin:0 220px;animation:pulse 5s ease-in-out infinite}}
+</style>
+<g id="voice" fill="none" stroke="url(#signal)"><path opacity="0.96" style="animation-delay:-0.00s" d="M577 227 C580 227 605 190 652 221 S785 -190 920 212 S1060 477 1240 199"/>
+<path opacity="0.95" style="animation-delay:-0.09s" d="M577 227 C580 227 605 194 652 221 S785 -165 920 212 S1060 460 1240 199"/>
+<path opacity="0.91" style="animation-delay:-0.19s" d="M577 227 C580 227 605 198 652 221 S785 -141 920 212 S1060 443 1240 199"/>
+<path opacity="0.86" style="animation-delay:-0.28s" d="M577 227 C580 227 605 201 652 221 S785 -116 920 212 S1060 426 1240 199"/>
+<path opacity="0.79" style="animation-delay:-0.38s" d="M577 227 C580 227 605 205 652 221 S785 -91 920 212 S1060 410 1240 199"/>
+<path opacity="0.71" style="animation-delay:-0.47s" d="M577 227 C580 227 605 209 652 221 S785 -67 920 212 S1060 393 1240 199"/>
+<path opacity="0.63" style="animation-delay:-0.56s" d="M577 227 C580 227 605 213 652 221 S785 -42 920 212 S1060 376 1240 199"/>
+<path opacity="0.55" style="animation-delay:-0.66s" d="M577 227 C580 227 605 216 652 221 S785 -17 920 212 S1060 359 1240 199"/>
+<path opacity="0.48" style="animation-delay:-0.75s" d="M577 227 C580 227 605 220 652 221 S785 8 920 212 S1060 342 1240 199"/>
+<path opacity="0.42" style="animation-delay:-0.84s" d="M577 227 C580 227 605 224 652 221 S785 32 920 212 S1060 325 1240 199"/>
+<path opacity="0.38" style="animation-delay:-0.94s" d="M577 227 C580 227 605 228 652 221 S785 57 920 212 S1060 308 1240 199"/>
+<path opacity="0.35" style="animation-delay:-1.03s" d="M577 227 C580 227 605 231 652 221 S785 82 920 212 S1060 291 1240 199"/>
+<path opacity="0.33" style="animation-delay:-1.13s" d="M577 227 C580 227 605 235 652 221 S785 106 920 212 S1060 275 1240 199"/>
+<path opacity="0.32" style="animation-delay:-1.22s" d="M577 227 C580 227 605 239 652 221 S785 131 920 212 S1060 258 1240 199"/>
+<path opacity="0.32" style="animation-delay:-1.31s" d="M577 227 C580 227 605 243 652 221 S785 156 920 212 S1060 241 1240 199"/>
+<path opacity="0.32" style="animation-delay:-1.41s" d="M577 227 C580 227 605 246 652 221 S785 180 920 212 S1060 224 1240 199"/>
+<path opacity="0.32" style="animation-delay:-1.50s" d="M577 227 C580 227 605 250 652 221 S785 205 920 212 S1060 207 1240 199"/>
+<path opacity="0.32" style="animation-delay:-1.59s" d="M577 227 C580 227 605 254 652 221 S785 230 920 212 S1060 190 1240 199"/>
+<path opacity="0.32" style="animation-delay:-1.69s" d="M577 227 C580 227 605 258 652 221 S785 254 920 212 S1060 173 1240 199"/>
+<path opacity="0.32" style="animation-delay:-1.78s" d="M577 227 C580 227 605 261 652 221 S785 279 920 212 S1060 156 1240 199"/>
+<path opacity="0.33" style="animation-delay:-1.88s" d="M577 227 C580 227 605 265 652 221 S785 304 920 212 S1060 140 1240 199"/>
+<path opacity="0.35" style="animation-delay:-1.97s" d="M577 227 C580 227 605 269 652 221 S785 328 920 212 S1060 123 1240 199"/>
+<path opacity="0.38" style="animation-delay:-2.06s" d="M577 227 C580 227 605 273 652 221 S785 353 920 212 S1060 106 1240 199"/>
+<path opacity="0.42" style="animation-delay:-2.16s" d="M577 227 C580 227 605 276 652 221 S785 378 920 212 S1060 89 1240 199"/>
+<path opacity="0.48" style="animation-delay:-2.25s" d="M577 227 C580 227 605 280 652 221 S785 403 920 212 S1060 72 1240 199"/>
+<path opacity="0.55" style="animation-delay:-2.34s" d="M577 227 C580 227 605 284 652 221 S785 427 920 212 S1060 55 1240 199"/>
+<path opacity="0.62" style="animation-delay:-2.44s" d="M577 227 C580 227 605 288 652 221 S785 452 920 212 S1060 38 1240 199"/>
+<path opacity="0.71" style="animation-delay:-2.53s" d="M577 227 C580 227 605 291 652 221 S785 477 920 212 S1060 21 1240 199"/>
+<path opacity="0.79" style="animation-delay:-2.63s" d="M577 227 C580 227 605 295 652 221 S785 501 920 212 S1060 5 1240 199"/>
+<path opacity="0.86" style="animation-delay:-2.72s" d="M577 227 C580 227 605 299 652 221 S785 526 920 212 S1060 -12 1240 199"/>
+<path opacity="0.91" style="animation-delay:-2.81s" d="M577 227 C580 227 605 303 652 221 S785 551 920 212 S1060 -29 1240 199"/>
+<path opacity="0.95" style="animation-delay:-2.91s" d="M577 227 C580 227 605 306 652 221 S785 575 920 212 S1060 -46 1240 199"/>
+<path opacity="0.96" style="animation-delay:-3.00s" d="M577 227 C580 227 605 310 652 221 S785 600 920 212 S1060 -63 1240 199"/>
+</g>
+</defs>
+<rect width="1200" height="400" rx="24" fill="#060609"/>
+<ellipse cx="865" cy="211" rx="330" ry="188" fill="url(#halo)" opacity=".53"/>
+<g transform="translate(0 46) scale(1 .75)"><use xlink:href="#voice" stroke-width="5" filter="url(#glow)" opacity=".68"/>
+<use xlink:href="#voice" stroke-width="1.65"/>
+</g><g fill="#fafaff" font-family="Arial, Helvetica, sans-serif">
+<g fill="#80eeff"><rect x="68" y="83" width="5" height="15" rx="2.5"/><rect x="78" y="74" width="5" height="33" rx="2.5"/><rect x="88" y="79" width="5" height="23" rx="2.5"/><rect x="98" y="85" width="5" height="11" rx="2.5"/></g>
+<text x="123" y="97" font-size="19" letter-spacing="4" fill="#b6bfce">BENGALURU, IN</text>
+<text x="60" y="225" font-size="106" font-weight="700" letter-spacing="-4">Darshan T<tspan fill="#71faff">.</tspan></text>
+<text x="67" y="295" font-size="34" letter-spacing="-.8" fill="#d5d6e6">AI &amp; Full-Stack Developer</text>
+</g></svg>
