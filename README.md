@@ -48,8 +48,28 @@ I graduated with an **MCA in 2026** after my BCA and completed about **10 months
 <h3 align="center">My toolkit</h3>
 
 <p align="center">
-  <code>Python</code> <code>FastAPI</code> <code>Django</code> <code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Node.js</code><br>
-  <code>Pipecat</code> <code>Gemini</code> <code>Qdrant</code> <code>OpenCV</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>Docker</code>
+  <strong>AI &amp; voice</strong><br>
+  <code>Pipecat</code> <code>Gemini</code> <code>LangChain</code> <code>RAG</code> <code>Qdrant</code>
+</p>
+
+<p align="center">
+  <strong>Machine learning &amp; data</strong><br>
+  <code>scikit-learn</code> <code>XGBoost</code> <code>pandas</code> <code>NumPy</code> <code>SARIMA</code>
+</p>
+
+<p align="center">
+  <strong>Computer vision</strong><br>
+  <code>YOLOv8</code> <code>OpenCV</code> <code>MediaPipe</code>
+</p>
+
+<p align="center">
+  <strong>Full-stack development</strong><br>
+  <code>Python</code> <code>FastAPI</code> <code>Django</code> <code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Node.js</code>
+</p>
+
+<p align="center">
+  <strong>Databases &amp; deployment</strong><br>
+  <code>PostgreSQL</code> <code>MongoDB</code> <code>Docker</code>
 </p>
 
 ---
